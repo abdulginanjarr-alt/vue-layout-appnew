@@ -73,10 +73,12 @@ const createUser = async () => {
   errorMsg.value = null
   response.value = null
   try {
-    const res = await axios.post('https://reqres.in/api/users', {
-      name: name.value,
-      job: job.value
-    })
+   const res = await axios.post('https://reqres.in/api/users', {
+  name: name.value,
+  job: job.value
+}, {
+  headers: { 'x-api-key': 'reqres-free-v1' }
+})
     response.value = res.data
     name.value = ''
     job.value = ''
