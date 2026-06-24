@@ -9,7 +9,7 @@
           <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center text-3xl">👥</div>
           <div>
             <h3 class="text-lg font-bold text-gray-800">UserHub App</h3>
-            <p class="text-sm text-gray-500">Praktikum Pertemuan 13 & 14</p>
+            <p class="text-sm text-gray-500">Praktikum Pertemuan 15</p>
           </div>
         </div>
 
@@ -34,7 +34,11 @@
           </div>
           <div class="flex justify-between">
             <span class="text-gray-400">API Source</span>
-            <span class="font-medium text-blue-600">reqres.in</span>
+            <span class="font-medium text-blue-600">JSONPlaceholder</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-400">Nama</span>
+            <span class="font-medium">Abdul Ginanjar</span>
           </div>
           <div class="flex justify-between">
             <span class="text-gray-400">NIM</span>

@@ -48,5 +48,6 @@ src/
 ```
 
 ## Info Mahasiswa
+- **Nama:** Abdul Ginanjar
 - **NIM:** D112411091
 - **Kelas:** IF-4A
